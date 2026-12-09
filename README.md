@@ -1,6 +1,6 @@
 ## Bem-vindo(a) ao perfil do Denis Henrique Rodrigues 👋
 
-Estudante de **Análise e Desenvolvimento de Sistemas** em transição de carreira para a área de **Dados & BI**, desenvolvendo estudos e projetos práticos com **Python**, **SQL** e **Power BI**.
+Estudante de **Análise e Desenvolvimento de Sistemas** em transição de carreira para a área de **Dados & BI**, evoluindo nos estudos e na prática de projetos com **Python**, **SQL** e **Power BI**.
 
 ### 🛠️ Tecnologias e Ferramentas    
 <div style="display: inline_block"><br>
