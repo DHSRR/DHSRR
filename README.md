@@ -1,15 +1,15 @@
-## Bem-vindo(a) ao perfil do Denis Henrique Rodrigues 
+## Bem-vindo(a) ao perfil do Denis Henrique Rodrigues 👋
 
- <div>
-   <a href="https://github.com/DHSRR">
-   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=DHSRR&show_icons=true&theme=transparent&include_all_commits=true&count_private=true"/>
-   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DHSRR&layout=compact&langs_count=6&theme=shadow_red"/>
-</div>
-    
+Estudante de **Análise e Desenvolvimento de Sistemas** em transição de carreira para a área de **Dados & BI**, desenvolvendo estudos e projetos práticos com **Python**, **SQL** e **Power BI**.
+
+### 🛠️ Tecnologias e Ferramentas    
 <div style="display: inline_block"><br>
   <img align="center" alt="Js" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
   <img align="center" alt="HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
   <img align="center" alt="CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
+  <img align="center" alt="Python" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
+  <img align="center" alt="PostgreSQL / SQL" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg">
+  <img align="center" alt="Git" height="35" width="45" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg">
 </div>
  
 <br>
